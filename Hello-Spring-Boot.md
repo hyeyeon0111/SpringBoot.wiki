@@ -1,4 +1,4 @@
-## Product에 대한 CRUD 메소드를 제공하는 REST API구현
+## Product에 대한 CRUD 메소드를 제공하는 REST API 구현
 
   - #### **프로젝트 구조**
     <img src = "https://user-images.githubusercontent.com/56067179/85832115-70aec480-b7ca-11ea-8eaa-c4edc64c0d82.png" width="15%"><br/>
@@ -12,17 +12,17 @@
       <img src = "https://user-images.githubusercontent.com/56067179/85832113-70162e00-b7ca-11ea-8964-d27220c4b265.png" width="80%"><br/>
 
     - **Retrieve/Get (GET)**
-      - **GET**http://localhost:9090/api/v1/products
+      - **GET** http://localhost:9090/api/v1/products
       <img src = "https://user-images.githubusercontent.com/56067179/85832109-6ee50100-b7ca-11ea-9c75-b222404e90a4.png" width="80%"><br/>
 
       - **GET** http://localhost:9090/api/v1/products/{id}
       <img src = "https://user-images.githubusercontent.com/56067179/85832112-6f7d9780-b7ca-11ea-9b2d-8fe6208d9046.png" width="80%"><br/>
 
-      - **GET** http://localhost:9090/api/v1/category/{category}
+      - **GET** http://localhost:9090/api/v1/products/category/{category}
       <img src = "https://user-images.githubusercontent.com/56067179/85832111-6f7d9780-b7ca-11ea-8a30-64a3639eb1a5.png" width="80%"><br/>
 
     - **Update (PUT)**
-      - **UPDATE** http://localhost:9090/api/v1/product/{id}
+      - **UPDATE** http://localhost:9090/api/v1/products/{id}
       <img src = "https://user-images.githubusercontent.com/56067179/85832116-70aec480-b7ca-11ea-967d-706fea482588.png" width="80%"><br/>
 
     - **Delete (DELETE)**
