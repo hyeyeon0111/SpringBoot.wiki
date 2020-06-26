@@ -1,12 +1,10 @@
 ## Product에 대한 CRUD 메소드를 제공하는 REST API구현
 
-  - ### **프로젝트 구조**
+  - #### **프로젝트 구조**
     <img src = "https://user-images.githubusercontent.com/56067179/85832115-70aec480-b7ca-11ea-8eaa-c4edc64c0d82.png" width="15%"><br/>
 
-  - ### **Database**
-    - **data.sql를 이용하여 미리 10개 이상의 Product 생성**
-      - **MySQL Workbench**
-      <img src = "https://user-images.githubusercontent.com/56067179/85832113-70162e00-b7ca-11ea-8964-d27220c4b265.png" width="80%"><br/>
+  - #### **Database - data.sql를 이용하여 미리 10개의 Product 생성**<br/>
+      <img src = "https://user-images.githubusercontent.com/56067179/85833174-452cd980-b7cc-11ea-86e3-71457605a562.png" width="40%"><br/>
 
   - ### **Postman - API 요청/응답 메시지**
     - **Create/Add (POST)**
