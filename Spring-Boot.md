@@ -26,6 +26,6 @@
       <img src = "https://user-images.githubusercontent.com/56067179/85826832-f5481580-b7bf-11ea-85ac-c92998e2898d.png" width="80%"><br/>
 
   - ### **Actator**
-    - **mappings - Products REST API의 URL Mapping 정보**
-      - **http://localhost:9090/api/v1/actator/mappings**
-      <img src = "https://user-images.githubusercontent.com/56067179/85826823-f416e880-b7bf-11ea-8965-8a41d441b90f.png" width="80%"><br/>
+    - **mappings - Product REST API의 URL Mapping 정보**
+      - **http://localhost:9090/actator/mappings**
+      <img src = "https://user-images.githubusercontent.com/56067179/85830077-f466b200-b7c6-11ea-8869-5b42dee2ad70.png" width="80%"><br/>
