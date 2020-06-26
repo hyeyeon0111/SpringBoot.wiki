@@ -22,7 +22,7 @@
       <img src = "https://user-images.githubusercontent.com/56067179/85832111-6f7d9780-b7ca-11ea-8a30-64a3639eb1a5.png" width="80%"><br/>
 
     - **Update (PUT)**
-      - **UPDATE** http://localhost:9090/api/v1/products/{id}
+      - **PUT** http://localhost:9090/api/v1/products/{id}
       <img src = "https://user-images.githubusercontent.com/56067179/85832116-70aec480-b7ca-11ea-967d-706fea482588.png" width="80%"><br/>
 
     - **Delete (DELETE)**
