@@ -32,7 +32,7 @@
       - **After Delete**<br/>
       <img src = "https://user-images.githubusercontent.com/56067179/85832105-6e4c6a80-b7ca-11ea-95da-3a957535c699.png" width="80%"><br/>
 
-  - #### **Actator**
+  - #### **Actuator**
     - **mappings - Product REST API의 URL Mapping 정보**
       - **http://localhost:9090/actator/mappings**
       <img src = "https://user-images.githubusercontent.com/56067179/85832100-6d1b3d80-b7ca-11ea-8e62-5f2d7540eb40.png" width="80%"><br/>
